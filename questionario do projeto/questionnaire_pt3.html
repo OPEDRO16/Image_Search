@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Questionnaire</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles/questionnaire.css">
+    <script src="scripts/utilities.js" defer></script>
+    <script src="scripts/questionnaire.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <div class="container my-5">
+
+            <h1>Avaliação Global</h1>
+
+
+
+            <form action="#" method="post" id="Avaliação-global-form">
+
+                <!-- avaliaçao 1 -->
+                <div class="mb-4">
+                    <label class="form-label">1. Acho que gostaria de utilizar este produto com frequência. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="frequenciaRadioOptions" id="frequenciaRadio1"
+                            value="1">
+                        <label class="form-check-label" for="frequenciaRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="frequenciaRadioOptions" id="frequenciaRadio2"
+                            value="2">
+                        <label class="form-check-label" for="frequenciaRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="frequenciaRadioOptions" id="frequenciaRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="frequenciaRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="frequenciaRadioOptions" id="frequenciaRadio4"
+                            value="4">
+                        <label class="form-check-label" for="frequenciaRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="frequenciaRadioOptions" id="frequenciaRadio5"
+                            value="5">
+                        <label class="form-check-label" for="frequenciaRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 2 -->
+                <div class="mb-4">
+                    <label class="form-label">2. Considerei o produto mais complexo do que necessário. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="complexidadeRadioOptions"
+                            id="complexidadeRadio1" value="1">
+                        <label class="form-check-label" for="complexidadeRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="complexidadeRadioOptions"
+                            id="complexidadeRadio2" value="2">
+                        <label class="form-check-label" for="complexidadeRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="complexidadeRadioOptions"
+                            id="complexidadeRadio3" value="3" required>
+                        <label class="form-check-label" for="complexidadeRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="complexidadeRadioOptions"
+                            id="complexidadeRadio4" value="4">
+                        <label class="form-check-label" for="complexidadeRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="complexidadeRadioOptions"
+                            id="complexidadeRadio5" value="5">
+                        <label class="form-check-label" for="complexidadeRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 3 -->
+                <div class="mb-4">
+                    <label class="form-label">3. Achei o produto fácil de utilizar. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="facilidadeRadioOptions" id="facilidadeRadio1"
+                            value="1">
+                        <label class="form-check-label" for="facilidadeRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="facilidadeRadioOptions" id="facilidadeRadio2"
+                            value="2">
+                        <label class="form-check-label" for="facilidadeRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="facilidadeRadioOptions" id="facilidadeRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="facilidadeRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="facilidadeRadioOptions" id="facilidadeRadio4"
+                            value="4">
+                        <label class="form-check-label" for="facilidadeRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="facilidadeRadioOptions" id="facilidadeRadio5"
+                            value="5">
+                        <label class="form-check-label" for="facilidadeRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 4 -->
+                <div class="mb-4">
+                    <label class="form-label">4. Acho que necessitaria de ajuda de um técnico para conseguir utilizar
+                        este produto. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ajudaRadioOptions" id="ajudaRadio1"
+                            value="1">
+                        <label class="form-check-label" for="ajudaRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ajudaRadioOptions" id="ajudaRadio2"
+                            value="2">
+                        <label class="form-check-label" for="ajudaRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ajudaRadioOptions" id="ajudaRadio3" value="3"
+                            required>
+                        <label class="form-check-label" for="ajudaRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ajudaRadioOptions" id="ajudaRadio4"
+                            value="4">
+                        <label class="form-check-label" for="ajudaRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ajudaRadioOptions" id="ajudaRadio5"
+                            value="5">
+                        <label class="form-check-label" for="ajudaRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 5 -->
+                <div class="mb-4">
+                    <label class="form-label">5. Considerei que as várias funcionalidades deste produto estavam bem
+                        implementadas. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="integracaoRadioOptions" id="integracaoRadio1"
+                            value="1">
+                        <label class="form-check-label" for="integracaoRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="integracaoRadioOptions" id="integracaoRadio2"
+                            value="2">
+                        <label class="form-check-label" for="integracaoRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="integracaoRadioOptions" id="integracaoRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="integracaoRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="integracaoRadioOptions" id="integracaoRadio4"
+                            value="4">
+                        <label class="form-check-label" for="integracaoRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="integracaoRadioOptions" id="integracaoRadio5"
+                            value="5">
+                        <label class="form-check-label" for="integracaoRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 6 -->
+                <div class="mb-4">
+                    <label class="form-label">6. Achei que este produto tinha muitas inconsistências. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inconsistenciasRadioOptions"
+                            id="inconsistenciasRadio1" value="1">
+                        <label class="form-check-label" for="inconsistenciasRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inconsistenciasRadioOptions"
+                            id="inconsistenciasRadio2" value="2">
+                        <label class="form-check-label" for="inconsistenciasRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inconsistenciasRadioOptions"
+                            id="inconsistenciasRadio3" value="3" required>
+                        <label class="form-check-label" for="inconsistenciasRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inconsistenciasRadioOptions"
+                            id="inconsistenciasRadio4" value="4">
+                        <label class="form-check-label" for="inconsistenciasRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inconsistenciasRadioOptions"
+                            id="inconsistenciasRadio5" value="5">
+                        <label class="form-check-label" for="inconsistenciasRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 7 -->
+                <div class="mb-4">
+                    <label class="form-label">7. Suponho que a maioria das pessoas aprenderia a utilizar rapidamente
+                        este produto. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="aprenderRadioOptions" id="aprenderRadio1"
+                            value="1">
+                        <label class="form-check-label" for="aprenderRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="aprenderRadioOptions" id="aprenderRadio2"
+                            value="2">
+                        <label class="form-check-label" for="aprenderRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="aprenderRadioOptions" id="aprenderRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="aprenderRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="aprenderRadioOptions" id="aprenderRadio4"
+                            value="4">
+                        <label class="form-check-label" for="aprenderRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="aprenderRadioOptions" id="aprenderRadio5"
+                            value="5">
+                        <label class="form-check-label" for="aprenderRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 8 -->
+                <div class="mb-4">
+                    <label class="form-label">8. Considerei o produto muito complicado de utilizar. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="utilizacaoRadioOptions" id="utilizacaoRadio1"
+                            value="1">
+                        <label class="form-check-label" for="utilizacaoRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="utilizacaoRadioOptions" id="utilizacaoRadio2"
+                            value="2">
+                        <label class="form-check-label" for="utilizacaoRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="utilizacaoRadioOptions" id="utilizacaoRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="utilizacaoRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="utilizacaoRadioOptions" id="utilizacaoRadio4"
+                            value="4">
+                        <label class="form-check-label" for="utilizacaoRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="utilizacaoRadioOptions" id="utilizacaoRadio5"
+                            value="5">
+                        <label class="form-check-label" for="utilizacaoRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 9 -->
+                <div class="mb-4">
+                    <label class="form-label">9. Senti-me muito confortavél a utilizar este produto. *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="confortoRadioOptions" id="confortoRadio1"
+                            value="1">
+                        <label class="form-check-label" for="confortoRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="confortoRadioOptions" id="confortoRadio2"
+                            value="2">
+                        <label class="form-check-label" for="confortoRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="confortoRadioOptions" id="confortoRadio3"
+                            value="3" required>
+                        <label class="form-check-label" for="confortoRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="confortoRadioOptions" id="confortoRadio4"
+                            value="4">
+                        <label class="form-check-label" for="confortoRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="confortoRadioOptions" id="confortoRadio5"
+                            value="5">
+                        <label class="form-check-label" for="confortoRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <!-- avaliaçao 10 -->
+                <div class="mb-4">
+                    <label class="form-label">10. Tive que aprender muito antes de conseguir lidar com este produto.
+                        *</label>
+                    <br>
+                    <span>Discordo completamente</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="lidarRadioOptions" id="lidarRadio1"
+                            value="1">
+                        <label class="form-check-label" for="lidarRadio1">1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="lidarRadioOptions" id="lidarRadio2"
+                            value="2">
+                        <label class="form-check-label" for="lidarRadio2">2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="lidarRadioOptions" id="lidarRadio3" value="3"
+                            required>
+                        <label class="form-check-label" for="lidarRadio3">3</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="lidarRadioOptions" id="lidarRadio4"
+                            value="4">
+                        <label class="form-check-label" for="lidarRadio4">4</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="lidarRadioOptions" id="lidarRadio5"
+                            value="5">
+                        <label class="form-check-label" for="lidarRadio5">5</label>
+                    </div>
+                    <span>Concordo completamente</span>
+                </div>
+
+                <div>
+                    <p>Escala Semântica da Experiência do Utilizador</p>
+                    <label class="form-label">Para cada par de adjetivos, selecione a opção que melhor descreve a sua
+                        experiência de
+                        utilização deste site.
+                    </label>
+                    <div class="slider-row">
+                        <span class="slider-label-left">Eficiente</span>
+                        <div class="slider-container">
+                            <input type="range" class="form-range" min="1" max="5" id="eficienteRange2" value="3" required>
+                        </div>
+                        <span class="slider-label-right">Ineficiente</span>
+                    </div>
+                    <div class="slider-row">
+                        <span class="slider-label-left">Fácil</span>
+                        <div class="slider-container">
+                            <input type="range" class="form-range" min="1" max="5" id="facilRange2" value="3" required>
+                        </div>
+                        <span class="slider-label-right">Dificil</span>
+                    </div>
+                    <div class="slider-row">
+                        <span class="slider-label-left">Confuso</span>
+                        <div class="slider-container">
+                            <input type="range" class="form-range" min="1" max="5" id="confusaoRange2" value="3" required>
+                        </div>
+                        <span class="slider-label-right">Evidente</span>
+                    </div>
+                    <div class="slider-row">
+                        <span class="slider-label-left">Desinteressante</span>
+                        <div class="slider-container">
+                            <input type="range" class="form-range" min="1" max="5" id="interesseRange2" value="3" required>
+                        </div>
+                        <span class="slider-label-right">Interessante</span>
+                    </div>
+                    
+                </div>
+
+                <br>
+                <button id="fim" type="submit" class="btn btn-primary" href="index.html">Terminar questionario</button>
+
+            </form>
+        </div>
+
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

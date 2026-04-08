@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Questionnaire</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles/questionnaire.css">
+    <script src="scripts/utilities.js" defer></script>
+    <script src="scripts/questionnaire.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        
+        <div class="container my-5">
+
+            <h1>Caracterização</h1>
+
+            <form action="#" method="post" id="characterization-form">
+                <!-- Pergunta 1 -->
+                <div class="mb-4">
+                    <label class="form-label">1. Qual é a sua idade? *</label>
+                    <div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age1" name="age" value="18" required>
+                            <label class="form-check-label" for="age1"><18</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age2" name="age" value="18-24">
+                            <label class="form-check-label" for="age2">18-24</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age3" name="age" value="25-29">
+                            <label class="form-check-label" for="age3">25-29</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age4" name="age" value="30-34">
+                            <label class="form-check-label" for="age4">30-34</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age5" name="age" value="35-39">
+                            <label class="form-check-label" for="age5">35-39</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="age6" name="age" value=">=40">
+                            <label class="form-check-label" for="age6">>= 40</label>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Pergunta 2 -->
+                <div class="mb-4">
+                    <label class="form-label">2. Com que género se identifica? *</label>
+                    <div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="male" name="gender" value="Masculino" required>
+                            <label class="form-check-label" for="male">Masculino</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="female" name="gender" value="Feminino">
+                            <label class="form-check-label" for="female">Feminino</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="noreply" name="gender" value="Outro">
+                            <label class="form-check-label" for="noreply">Outro</label>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Pergunta 3 -->
+                <div class="mb-4">
+                    <label class="form-label">3. Com que frequência utiliza galerias de imagens? *</label>
+                    <div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="daily" name="galery-frequency" value="Diariamente" required>
+                            <label class="form-check-label" for="daily">Diariamente</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="weekly" name="galery-frequency" value="Algumas vezes por semana">
+                            <label class="form-check-label" for="weekly">Algumas vezes por semana</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="monthly" name="galery-frequency" value="Algumas vezes por mês">
+                            <label class="form-check-label" for="monthly">Algumas vezes por mês</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="rarely" name="galery-frequency" value="Raramente">
+                            <label class="form-check-label" for="rarely">Raramente</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="never" name="galery-frequency" value="Nunca">
+                            <label class="form-check-label" for="never">Nunca</label>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Pergunta 4 -->
+                <div class="mb-4">
+                    <label class="form-label">4.1. Indique, a galeria que mais utiliza. **</label>
+                    <div class="row">
+                        <select class="form-select" name="galery1" required>
+                            <option value="">Selecione...</option>
+                            <option value="Google Photos">Google Photos</option>
+                            <option value="Pinterest">Pinterest</option>
+                            <option value="Flickr">Flickr</option>
+                            <option value="Pexels">Pexels</option>
+                            <option value="Freepik">Freepik</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="mb-4">
+                    <label class="form-label">4.2 Indique, a segunda galeria que mais utiliza. **</label>
+                    <div class="row">
+                        <select class="form-select" name="galery2" required>
+                            <option value="">Selecione...</option>
+                            <option value="Google Photos">Google Photos</option>
+                            <option value="Pinterest">Pinterest</option>
+                            <option value="Flickr">Flickr</option>
+                            <option value="Pexels">Pexels</option>
+                            <option value="Freepik">Freepik</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="mb-4">
+                    <label class="form-label">4.3 Indique, a terceira galeria que mais utiliza. **</label>
+                    <div class="row">
+                        <select class="form-select" name="galery3" required>
+                            <option value="">Selecione...</option>
+                            <option value="Google Photos">Google Photos</option>
+                            <option value="Pinterest">Pinterest</option>
+                            <option value="Flickr">Flickr</option>
+                            <option value="Pexels">Pexels</option>
+                            <option value="Freepik">Freepik</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+        
+                <!-- Pergunta 5 -->
+                <div class="mb-4">
+                    <label class="form-label">5. Conhece outras galerias de imagens?</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" id="no" name="other-galerys" value="Não" required>
+                        <label class="form-check-label" for="no">Não</label>
+                    </div>
+                    <div class="form-check" id="other-galerys-yes">
+                        <input class="form-check-input" type="radio" id="yes" name="other-galerys" value="Sim">
+                        <label class="form-check-label" for="yes">Sim. Quais?</label>
+                        <input type="text" class="form-control mt-2" id="other-galerys-text" name="other-galerys-text" placeholder="Especifique por favor">
+                    </div>                    
+                </div>
+                
+                <button type="submit" class="btn btn-primary" href="questionnaire_pt2.html">Próxima Página</button>
+            </form>
+        </div>
+
+        
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

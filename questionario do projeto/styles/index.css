@@ -1,0 +1,107 @@
+/* Definições globais */
+body {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/fundoBrown.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #86757B;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do container principal */
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #E4DCDD;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal */
+h1 {
+    font-size: 2em;
+    color: #514347;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Estilo da navegação e da lista */
+nav {
+    margin-top: 20px;
+}
+
+.list-group {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Estilo dos itens da lista */
+.list-group-item {
+    background-color: #E4DCDD;
+    border: none;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+/* Estilo dos botões */
+.list-group-item a.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+    color: #E4DCDD;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.list-group-item a.btn-primary {
+    background-color: #514347;
+    border-color: #514347;
+}
+
+.list-group-item a.btn-primary:active{
+    background-color: #514347;
+    border-color: #514347;
+}
+
+.list-group-item a.btn-success {
+    background-color: #67585D;
+    border-color: #67585D;
+}
+
+.list-group-item a.btn-success:active{
+    background-color: #67585D;
+    border-color: #67585D;
+}
+
+.list-group-item a.btn-secondary {
+    background-color: #86757B;
+    border-color: #86757B;
+}
+
+.list-group-item a.btn-secondary:active{
+    background-color: #86757B;
+    border-color: #86757B;
+}
+
+/* Efeitos de hover e clique nos botões */
+.list-group-item a.btn:hover {
+    transform: scale(1.2);
+}
+
+.list-group-item a.btn:active {
+    transform: scale(0.95);
+}
+
+/* Ícones */
+.list-group-item i {
+    margin-right: 10px;
+    font-size: 1.5em;
+}

@@ -1,0 +1,93 @@
+body {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/fundoQuestionario1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 800px;
+    padding: 30px;
+    background-color: #E4DCDD;
+    border-radius: 10px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #514347;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+    color: #433639;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555555;
+    text-align: justify;
+}
+
+
+p ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+p ul li {
+    font-size: 1rem;
+    color: #4a4a4a;
+    padding-left: 1rem;
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+.btn-primary {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 2rem auto 0;
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    background-color: #86757B;
+    border: none;
+    transition: background-color 0.3s, transform 0.1s;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background-color: #433639;
+}
+
+.btn-primary:active{
+    transform: scale(0.98);
+    background-color: #433639;
+    border-color: #433639;;
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}

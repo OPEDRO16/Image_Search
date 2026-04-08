@@ -1,0 +1,169 @@
+body {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/fundo123.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 750px;
+    padding: 20px;
+    background-color: #E4DCDD;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #514347;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+form {
+    font-size: 1rem;
+    color: #433639;
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #433639;
+}
+
+.form-check {
+    margin-bottom: 0.5rem;
+}
+
+.form-check-input {
+    margin-right: 0.5rem;
+}
+
+.form-check-label {
+    font-size: 1rem;
+    color: #666666;
+}
+
+.form-select {
+    border-radius: 5px;
+    border: 1px solid #E4DCDD;
+    transition: border-color 0.3s;
+}
+
+.form-select:focus {
+    border-color: #86757B;
+    box-shadow: 0 0 5px #9F9394;
+}
+
+#other-sites-text {
+    display: none;
+}
+
+#other-sites-yes input[type="radio"]:checked ~ #other-sites-text {
+    display: block;
+    margin-top: 0.5rem;
+    transition: opacity 0.3s;
+}
+
+#other-sites-text {
+    opacity: 1;
+}
+
+.btn-primary {
+    font-size: 1.1rem;
+    padding: 0.6rem 2rem;
+    background-color: #86757B;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.form-check-input:checked {
+    background-color: #514347;
+    border-color: #433639;
+    box-shadow: 0 0 0 0.2rem #86757B;
+}
+
+.form-select:focus{
+    appearance: none;
+    border-color: #433639;
+    box-shadow: 0 0 0 0.2rem #86757B; 
+}
+
+.form-select:checked {
+    background-color: #514347;
+    color: #E4DCDD;
+}
+
+.form-control:focus{
+    border-color: #514347;
+    box-shadow: 0 0 0 0.2rem #86757B;     
+}
+
+
+.btn-primary:hover {
+    background-color: #433639;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+    background-color: #433639;
+    border-color: #433639;;
+}
+
+.form-range::-webkit-slider-thumb{
+    background-color: #514347; /* Mude a cor para vermelho */
+    cursor: pointer;
+    box-shadow: 0 0 5px #86757B;
+}
+
+.form-range::-webkit-slider-thumb:active{
+    appearance: none;
+    background-color: #514347;
+    border-color: #514347;
+    box-shadow: 0 0 5px #86757B;
+    
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}
+
+/*Slider Styling*/
+.slider-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.slider-label-left,
+.slider-label-right {
+    width: 100px; 
+    text-align: center;
+    font-size: 0.9rem;
+    color: #514347;
+}
+
+.slider-container {
+    flex-grow: 1;
+}
+
+.form-range {
+    width: 100%;
+}
